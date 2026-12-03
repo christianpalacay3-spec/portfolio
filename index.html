@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christian Q. Palacay — Portfolio</title>
+    <meta name="description" content="Portfolio of Christian Q. Palacay - Aspiring Developer and 4th-year BSIT Student at Bulacan State University.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        bg: '#09090b',
+                        surface: '#121214',
+                        border: '#27272a',
+                        muted: '#a1a1aa',
+                        accent: '#d97706' // Warm amber editorial accent
+                    },
+                    fontFamily: {
+                        serif: ['Instrument Serif', 'Georgia', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #09090b;
+            color: #f4f4f5;
+            font-family: 'Inter', sans-serif;
+            letter-spacing: -0.01em;
+        }
+        .editorial-border {
+            border-color: rgba(255, 255, 255, 0.08);
+        }
+        .editorial-border-hover:hover {
+            border-color: rgba(217, 119, 6, 0.4);
+        }
+        .serif-italic {
+            font-family: 'Instrument Serif', serif;
+            font-style: italic;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #09090b;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #27272a;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body class="bg-[#09090b] text-[#f4f4f5] selection:bg-amber-600 selection:text-white">
+
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-[#09090b]/80 backdrop-blur-md border-b editorial-border">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#home" class="font-mono text-xs tracking-wider text-muted hover:text-white transition-colors">
+                [CP // 2026]
+            </a>
+
+            <nav class="hidden md:flex items-center space-x-8 text-xs font-mono">
+                <a href="#about" class="text-muted hover:text-white transition-colors">01. ABOUT</a>
+                <a href="#education" class="text-muted hover:text-white transition-colors">02. EDUCATION</a>
+                <a href="#skills" class="text-muted hover:text-white transition-colors">03. SKILLS</a>
+                <a href="#projects" class="text-muted hover:text-white transition-colors">04. PROJECTS</a>
+                <a href="#reflection" class="text-muted hover:text-white transition-colors">05. REFLECTION</a>
+                <a href="#resume" class="text-muted hover:text-white transition-colors">06. RESUME</a>
+                <a href="#contact" class="text-muted hover:text-white transition-colors">07. CONTACT</a>
+            </nav>
+
+            <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                <i data-lucide="menu" class="w-5 h-5"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#121214] border-b editorial-border px-6 py-4">
+            <div class="flex flex-col space-y-3 font-mono text-xs">
+                <a href="#about" class="mobile-link text-muted hover:text-white">01. ABOUT</a>
+                <a href="#education" class="mobile-link text-muted hover:text-white">02. EDUCATION</a>
+                <a href="#skills" class="mobile-link text-muted hover:text-white">03. SKILLS</a>
+                <a href="#projects" class="mobile-link text-muted hover:text-white">04. PROJECTS</a>
+                <a href="#reflection" class="mobile-link text-muted hover:text-white">05. REFLECTION</a>
+                <a href="#resume" class="mobile-link text-muted hover:text-white">06. RESUME</a>
+                <a href="#contact" class="mobile-link text-muted hover:text-white">07. CONTACT</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen pt-32 pb-20 flex flex-col justify-center max-w-6xl mx-auto px-6">
+        <div class="grid lg:grid-cols-12 gap-12 items-end">
+            <div class="lg:col-span-8 space-y-6">
+                <div class="inline-flex items-center gap-2 font-mono text-xs text-amber-500 border border-amber-500/20 px-3 py-1 rounded-full bg-amber-500/5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+                    BULACAN STATE UNIVERSITY — BSIT 4TH YEAR
+                </div>
+
+                <h1 class="text-6xl md:text-8xl font-light tracking-tight text-white leading-[0.95]">
+                    Christian Q. <br />
+                    <span class="font-serif-italic font-normal text-amber-500">Palacay</span>
+                </h1>
+
+                <p class="font-mono text-xs text-muted tracking-wider uppercase">
+                    // Building my way into the digital world.
+                </p>
+
+                <p class="text-lg md:text-xl text-muted font-light max-w-xl leading-relaxed">
+                    Aspiring web & software developer, lifelong learner, and curious builder based in San Jose del Monte, Bulacan.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-4 pt-4">
+                    <a href="#projects" class="px-6 py-3 bg-white text-black text-xs font-mono font-medium rounded hover:bg-gray-200 transition-colors">
+                        VIEW PROJECTS →
+                    </a>
+                    <a href="#contact" class="px-6 py-3 border editorial-border text-xs font-mono font-medium rounded hover:border-amber-500 transition-colors">
+                        GET IN TOUCH
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-4 flex flex-col items-start lg:items-end">
+                <div class="w-full max-w-xs border editorial-border p-3 bg-surface rounded">
+                    <div class="aspect-[4/5] overflow-hidden rounded mb-3 bg-[#0a0a0a]">
+                        <img src="My photo.jpg" alt="Christian Q. Palacay" class="w-full h-full object-cover grayscale contrast-125 hover:grayscale-0 transition-all duration-700" />
+                    </div>
+                    <div class="flex items-center justify-between font-mono text-[10px] text-muted">
+                        <span>LOC: SJDM, BULACAN</span>
+                        <span class="text-amber-500">STATUS: ACTIVE</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-24 pt-8 border-t editorial-border grid grid-cols-2 md:grid-cols-4 gap-6 font-mono text-xs">
+            <div>
+                <span class="text-muted block mb-1">PROGRAM</span>
+                <span class="text-white">BS Information Technology</span>
+            </div>
+            <div>
+                <span class="text-muted block mb-1">INSTITUTION</span>
+                <span class="text-white">Bulacan State University</span>
+            </div>
+            <div>
+                <span class="text-muted block mb-1">FOCUS</span>
+                <span class="text-white">Web & Software Dev</span>
+            </div>
+            <div>
+                <span class="text-muted block mb-1">SOCIALS</span>
+                <div class="flex items-center gap-3 mt-1">
+                    <a href="https://www.facebook.com/profile.php?id=61591202553058" target="_blank" title="Facebook"><img src="facebook logo.jpg" alt="FB" class="w-4 h-4 rounded-full object-cover" /></a>
+                    <a href="https://www.instagram.com/x_chuan_/" target="_blank" title="Instagram"><img src="instagram logo.jpg" alt="IG" class="w-4 h-4 rounded-full object-cover" /></a>
+                    <a href="https://discordapp.com/users/aisaka8874" target="_blank" title="Discord"><img src="discord logo.jpg" alt="Discord" class="w-4 h-4 rounded-full object-cover" /></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-28 border-t editorial-border bg-surface/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="font-mono text-xs text-amber-500 mb-3">// 01. ABOUT ME</div>
+            <h2 class="text-4xl md:text-5xl font-light text-white mb-16 tracking-tight">
+                Rooted in curiosity, <span class="font-serif-italic text-amber-500">driven</span> by code.
+            </h2>
+
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-7 space-y-6 text-base text-muted leading-relaxed font-light">
+                    <p class="text-xl text-white font-serif-italic">
+                        "Hey! I'm a friendly 4th-year BS Information Technology student at Bulacan State University, living in San Jose del Monte, Bulacan."
+                    </p>
+                    <p>
+                        I'm really into learning more about web and software development. I approach coding with independence, quiet ambition, and a genuine hunger to understand how digital systems tick.
+                    </p>
+                    <p class="p-4 border-l-2 border-amber-500 bg-[#09090b] text-xs font-mono text-gray-400">
+                        Note: "Outside of coding, I'm a young chain smoker—just keeping it real."
+                    </p>
+                </div>
+
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="border editorial-border p-6 rounded bg-[#09090b]">
+                        <h3 class="font-mono text-xs text-white mb-4 uppercase tracking-wider">// Interests & Hobbies</h3>
+                        <div class="grid grid-cols-2 gap-3 font-mono text-xs">
+                            <div class="p-3 border editorial-border rounded flex items-center gap-2.5 text-muted">
+                                <i data-lucide="gamepad-2" class="w-4 h-4 text-amber-500"></i>
+                                <span>Playing DOTA 2</span>
+                            </div>
+                            <div class="p-3 border editorial-border rounded flex items-center gap-2.5 text-muted">
+                                <i data-lucide="bike" class="w-4 h-4 text-amber-500"></i>
+                                <span>Riding bikes</span>
+                            </div>
+                            <div class="p-3 border editorial-border rounded flex items-center gap-2.5 text-muted">
+                                <i data-lucide="moon" class="w-4 h-4 text-amber-500"></i>
+                                <span>Sleeping</span>
+                            </div>
+                            <div class="p-3 border editorial-border rounded flex items-center gap-2.5 text-muted">
+                                <i data-lucide="music" class="w-4 h-4 text-amber-500"></i>
+                                <span>Listening to MCR</span>
+                            </div>
+                            <div class="p-3 border editorial-border rounded flex items-center gap-2.5 text-muted">
+                                <i data-lucide="film" class="w-4 h-4 text-amber-500"></i>
+                                <span>Watching movies</span>
+                            </div>
+                            <div class="p-3 border editorial-border rounded flex items-center gap-2.5 text-muted">
+                                <i data-lucide="monitor" class="w-4 h-4 text-amber-500"></i>
+                                <span>Anime & K-dramas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Educational Background -->
+    <section id="education" class="py-28 border-t editorial-border">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="font-mono text-xs text-amber-500 mb-3">// 02. EDUCATION</div>
+            <h2 class="text-4xl md:text-5xl font-light text-white mb-16 tracking-tight">
+                My educational <span class="font-serif-italic text-amber-500">chronicle</span>.
+            </h2>
+
+            <div class="max-w-3xl space-y-6">
+                <!-- College -->
+                <div class="border editorial-border p-6 rounded bg-surface card-hover flex items-start gap-5">
+                    <div class="w-12 h-12 rounded border editorial-border bg-[#09090b] p-1 flex-shrink-0 overflow-hidden">
+                        <img src="Bulacan State University.png" alt="Bulacan State University" class="w-full h-full object-cover" />
+                    </div>
+                    <div>
+                        <div class="font-mono text-[10px] text-amber-500 mb-1">COLLEGE</div>
+                        <h3 class="text-lg font-medium text-white mb-1">Bulacan State University</h3>
+                        <p class="text-xs text-muted font-mono">Bachelor of Science in Information Technology — 4th Year</p>
+                    </div>
+                </div>
+
+                <!-- Senior High -->
+                <div class="border editorial-border p-6 rounded bg-surface card-hover flex items-start gap-5">
+                    <div class="w-12 h-12 rounded border editorial-border bg-[#09090b] p-1 flex-shrink-0 overflow-hidden">
+                        <img src="Japan-Philippines Institute.jpg" alt="Japan-Philippines Institute" class="w-full h-full object-cover" />
+                    </div>
+                    <div>
+                        <div class="font-mono text-[10px] text-amber-500 mb-1">SENIOR HIGH SCHOOL</div>
+                        <h3 class="text-lg font-medium text-white mb-1">Japan-Philippines Institute</h3>
+                        <p class="text-xs text-muted font-mono">Secondary Education</p>
+                    </div>
+                </div>
+
+                <!-- High School -->
+                <div class="border editorial-border p-6 rounded bg-surface card-hover flex items-start gap-5">
+                    <div class="w-12 h-12 rounded border editorial-border bg-[#09090b] p-1 flex-shrink-0 overflow-hidden">
+                        <img src="Sarmiento Homes Academy.jpg" alt="Sarmiento Homes Academy" class="w-full h-full object-cover" />
+                    </div>
+                    <div>
+                        <div class="font-mono text-[10px] text-amber-500 mb-1">HIGH SCHOOL</div>
+                        <h3 class="text-lg font-medium text-white mb-1">Sarmiento Homes Academy</h3>
+                        <p class="text-xs text-muted font-mono">Secondary Education</p>
+                    </div>
+                </div>
+
+                <!-- Elementary -->
+                <div class="border editorial-border p-6 rounded bg-surface card-hover flex items-start gap-5">
+                    <div class="w-12 h-12 rounded border editorial-border bg-[#09090b] p-1 flex-shrink-0 overflow-hidden">
+                        <img src="Sarmiento Homes Academy.jpg" alt="Sarmiento Homes Academy" class="w-full h-full object-cover" />
+                    </div>
+                    <div>
+                        <div class="font-mono text-[10px] text-amber-500 mb-1">ELEMENTARY</div>
+                        <h3 class="text-lg font-medium text-white mb-1">Sarmiento Homes Academy</h3>
+                        <p class="text-xs text-muted font-mono">Primary Education</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills and Talents -->
+    <section id="skills" class="py-28 border-t editorial-border bg-surface/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="font-mono text-xs text-amber-500 mb-3">// 03. SKILLS & CAPABILITIES</div>
+            <h2 class="text-4xl md:text-5xl font-light text-white mb-16 tracking-tight">
+                What I bring to the <span class="font-serif-italic text-amber-500">table</span>.
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="border editorial-border p-8 rounded bg-[#09090b]">
+                    <div class="flex items-center gap-3 mb-6">
+                        <i data-lucide="code" class="w-5 h-5 text-amber-500"></i>
+                        <h3 class="font-mono text-xs text-white tracking-widest uppercase">Technical Stack</h3>
+                    </div>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 font-mono text-xs">
+                        <div class="p-3 border editorial-border rounded text-center text-muted hover:text-white hover:border-amber-500 transition-colors">HTML</div>
+                        <div class="p-3 border editorial-border rounded text-center text-muted hover:text-white hover:border-amber-500 transition-colors">CSS</div>
+                        <div class="p-3 border editorial-border rounded text-center text-muted hover:text-white hover:border-amber-500 transition-colors">JavaScript</div>
+                        <div class="p-3 border editorial-border rounded text-center text-muted hover:text-white hover:border-amber-500 transition-colors">React</div>
+                        <div class="p-3 border editorial-border rounded text-center text-muted hover:text-white hover:border-amber-500 transition-colors">PostgreSQL</div>
+                        <div class="p-3 border editorial-border rounded text-center text-muted hover:text-white hover:border-amber-500 transition-colors">MySQL</div>
+                    </div>
+                </div>
+
+                <div class="border editorial-border p-8 rounded bg-[#09090b]">
+                    <div class="flex items-center gap-3 mb-6">
+                        <i data-lucide="user-check" class="w-5 h-5 text-amber-500"></i>
+                        <h3 class="font-mono text-xs text-white tracking-widest uppercase">Personal Skills</h3>
+                    </div>
+                    <div class="space-y-3 font-mono text-xs">
+                        <div class="p-3 border editorial-border rounded flex items-center justify-between text-muted">
+                            <span>Communication</span>
+                            <span class="text-amber-500">[Core]</span>
+                        </div>
+                        <div class="p-3 border editorial-border rounded flex items-center justify-between text-muted">
+                            <span>Teamwork</span>
+                            <span class="text-amber-500">[Core]</span>
+                        </div>
+                        <div class="p-3 border editorial-border rounded flex items-center justify-between text-muted">
+                            <span>Fast Learner</span>
+                            <span class="text-amber-500">[Core]</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects and Outputs -->
+    <section id="projects" class="py-28 border-t editorial-border">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="font-mono text-xs text-amber-500 mb-3">// 04. FEATURED PROJECTS</div>
+            <h2 class="text-4xl md:text-5xl font-light text-white mb-16 tracking-tight">
+                Things I've <span class="font-serif-italic text-amber-500">built</span>.
+            </h2>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="border editorial-border rounded bg-surface overflow-hidden card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="aspect-[16/10] overflow-hidden bg-[#09090b] border-b editorial-border">
+                            <img src="Portfolio Website.jpg" alt="Personal Portfolio Website" class="w-full h-full object-cover opacity-80 hover:opacity-100 transition-opacity" />
+                        </div>
+                        <div class="p-8">
+                            <div class="font-mono text-[10px] text-amber-500 mb-2">PORTFOLIO // WEB APP</div>
+                            <h3 class="text-2xl font-light text-white mb-3">Personal Portfolio Website</h3>
+                            <p class="text-sm text-muted leading-relaxed mb-6">
+                                My personal portfolio website, created to showcase my background, technical skills, projects, and journey as an aspiring developer.
+                            </p>
+                            <div class="flex flex-wrap gap-2 font-mono text-[10px] text-muted">
+                                <span class="px-2.5 py-1 border editorial-border rounded">React</span>
+                                <span class="px-2.5 py-1 border editorial-border rounded">Tailwind CSS</span>
+                                <span class="px-2.5 py-1 border editorial-border rounded">HTML5</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8 pt-0">
+                        <a href="#home" class="inline-flex items-center gap-2 text-xs font-mono text-white hover:text-amber-500 transition-colors">
+                            VIEW PROJECT <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="border editorial-border rounded bg-surface overflow-hidden card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="aspect-[16/10] overflow-hidden bg-[#09090b] border-b editorial-border">
+                            <img src="Gmail Manager.jpg" alt="Gmail Intelligence Manager" class="w-full h-full object-cover opacity-80 hover:opacity-100 transition-opacity" />
+                        </div>
+                        <div class="p-8">
+                            <div class="font-mono text-[10px] text-amber-500 mb-2">CAPSTONE PROJECT // WEB APP</div>
+                            <h3 class="text-2xl font-light text-white mb-3">Gmail Intelligence Manager</h3>
+                            <p class="text-sm text-muted leading-relaxed mb-6">
+                                A capstone project focused on Gmail management and intelligent email organization. Explore the application to learn more about its functionality.
+                            </p>
+                            <div class="flex flex-wrap gap-2 font-mono text-[10px] text-muted">
+                                <span class="px-2.5 py-1 border editorial-border rounded">JavaScript</span>
+                                <span class="px-2.5 py-1 border editorial-border rounded">Cloudflare Workers</span>
+                                <span class="px-2.5 py-1 border editorial-border rounded">API Integration</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8 pt-0">
+                        <a href="https://gmail-manager-app.bjm8178-gmail.workers.dev/" target="_blank" class="inline-flex items-center gap-2 text-xs font-mono text-white hover:text-amber-500 transition-colors">
+                            VISIT APPLICATION <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Journey -->
+    <section class="py-28 border-t editorial-border bg-surface/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="font-mono text-xs text-amber-500 mb-3">// 05. JOURNEY SO FAR</div>
+            <h2 class="text-4xl md:text-5xl font-light text-white mb-16 tracking-tight">
+                An honest <span class="font-serif-italic text-amber-500">reflection</span> of my path.
+            </h2>
+
+            <div class="max-w-3xl border editorial-border p-8 rounded bg-[#09090b]">
+                <p class="text-lg text-muted font-light leading-relaxed mb-8">
+                    "Every developer starts somewhere. I'm currently focused on learning, exploring technology, improving my skills, and building projects that help me grow. Although I haven't had formal professional experience yet, I'm continuously preparing myself for future opportunities."
+                </p>
+
+                <div class="grid sm:grid-cols-2 gap-6 pt-6 border-t editorial-border font-mono text-xs text-muted">
+                    <div class="flex items-center gap-3">
+                        <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                        Independent Learning
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                        Academic Projects
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                        Personal Development
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                        Exploring Web & Software
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reflection -->
+    <section id="reflection" class="py-28 border-t editorial-border">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="font-mono text-xs text-amber-500 mb-3">// 06. REFLECTION</div>
+
+            <div class="max-w-4xl py-12">
+                <blockquote class="text-3xl md:text-5xl font-light text-white leading-relaxed mb-8">
+                    "Throughout my journey, I've learned the importance of staying <span class="font-serif-italic text-amber-500">humble</span>, learning from other people, and becoming <span class="font-serif-italic text-amber-500">independent</span>."
+                </blockquote>
+                <p class="text-muted font-light leading-relaxed max-w-xl">
+                    I've realized that growth comes from taking responsibility, solving problems on my own, and being willing to learn from mistakes.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Goals -->
+    <section id="future" class="py-28 border-t editorial-border bg-surface/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="font-mono text-xs text-amber-500 mb-3">// 07. FUTURE GOALS</div>
+            <h2 class="text-4xl md:text-5xl font-light text-white mb-16 tracking-tight">
+                Where I'm <span class="font-serif-italic text-amber-500">headed</span>.
+            </h2>
+
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-7 space-y-4 font-mono text-xs">
+                    <div class="p-4 border editorial-border rounded bg-[#09090b] flex items-center gap-4">
+                        <span class="text-amber-500">01</span>
+                        <span class="text-white">Become more disciplined and overcome procrastination.</span>
+                    </div>
+                    <div class="p-4 border editorial-border rounded bg-[#09090b] flex items-center gap-4">
+                        <span class="text-amber-500">02</span>
+                        <span class="text-white">Improve my frontend development skills.</span>
+                    </div>
+                    <div class="p-4 border editorial-border rounded bg-[#09090b] flex items-center gap-4">
+                        <span class="text-amber-500">03</span>
+                        <span class="text-white">Gain more experience in building real-world applications.</span>
+                    </div>
+                    <div class="p-4 border editorial-border rounded bg-[#09090b] flex items-center gap-4">
+                        <span class="text-amber-500">04</span>
+                        <span class="text-white">Become a better problem solver.</span>
+                    </div>
+                    <div class="p-4 border editorial-border rounded bg-[#09090b] flex items-center gap-4">
+                        <span class="text-amber-500">05</span>
+                        <span class="text-white">Eventually become a Senior Software Developer.</span>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 border editorial-border p-8 rounded bg-[#09090b]">
+                    <div class="font-mono text-xs text-amber-500 mb-3 uppercase tracking-wider">// Personal Statement</div>
+                    <p class="text-sm text-muted leading-relaxed font-light">
+                        "I'm still a work in progress, but I know where I want to go. I want to keep learning, keep building, and become someone who can turn ideas into meaningful digital experiences."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="py-28 border-t editorial-border bg-surface/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="font-mono text-xs text-amber-500 mb-3">// 06. RESUME</div>
+            <h2 class="text-4xl md:text-5xl font-light text-white mb-16 tracking-tight">
+                Academic & Professional <span class="font-serif-italic text-amber-500">Credentials</span>.
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <a href="Christian_Palacay_CV (1) (1).pdf" target="_blank" class="border editorial-border p-8 rounded bg-[#09090b] card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-6">
+                            <i data-lucide="file-text" class="w-5 h-5 text-amber-500"></i>
+                            <h3 class="font-mono text-xs text-white tracking-widest uppercase">Curriculum Vitae</h3>
+                        </div>
+                        <p class="text-sm text-muted leading-relaxed mb-6">
+                            Detailed overview of my academic background, technical skills, and projects.
+                        </p>
+                    </div>
+                    <div class="font-mono text-[10px] text-amber-500">
+                        DOWNLOAD CV [PDF] →
+                    </div>
+                </a>
+
+                <a href="Cover Letter.pdf" target="_blank" class="border editorial-border p-8 rounded bg-[#09090b] card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-6">
+                            <i data-lucide="mail" class="w-5 h-5 text-amber-500"></i>
+                            <h3 class="font-mono text-xs text-white tracking-widest uppercase">Cover Letter</h3>
+                        </div>
+                        <p class="text-sm text-muted leading-relaxed mb-6">
+                            A personal introduction highlighting my passion and goals as an aspiring developer.
+                        </p>
+                    </div>
+                    <div class="font-mono text-[10px] text-amber-500">
+                        DOWNLOAD LETTER [PDF] →
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-28 border-t editorial-border">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="font-mono text-xs text-amber-500 mb-3">// 08. CONTACT & CONNECT</div>
+            <h2 class="text-4xl md:text-6xl font-light text-white mb-6 tracking-tight">
+                Let's build something <span class="font-serif-italic text-amber-500">great</span>.
+            </h2>
+            <p class="text-muted font-light max-w-xl mb-12">
+                Thanks for taking the time to explore my portfolio. I'm always open to learning, connecting, and discovering new opportunities.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-6 mb-16 font-mono text-xs">
+                <a href="https://t.me/bobosicarloatneil" target="_blank" class="p-6 border editorial-border rounded bg-surface hover:border-amber-500 transition-colors block">
+                    <span class="text-muted block mb-1">TELEGRAM</span>
+                    <span class="text-white">@bobosicarloatneil</span>
+                </a>
+                <a href="tel:09636908176" class="p-6 border editorial-border rounded bg-surface hover:border-amber-500 transition-colors block">
+                    <span class="text-muted block mb-1">PHONE NUMBER</span>
+                    <span class="text-white">09636908176</span>
+                </a>
+                <a href="mailto:christianpalacay3@gmail.com" class="p-6 border editorial-border rounded bg-surface hover:border-amber-500 transition-colors block">
+                    <span class="text-muted block mb-1">EMAIL ADDRESS</span>
+                    <span class="text-white truncate block">christianpalacay3@gmail.com</span>
+                </a>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-6 pt-10 border-t editorial-border font-mono text-xs text-muted">
+                <div class="flex items-center gap-5">
+                    <span>CONNECT:</span>
+                    <a href="https://www.facebook.com/profile.php?id=61591202553058" target="_blank" class="hover:text-white transition-colors flex items-center gap-2">
+                        <img src="facebook logo.jpg" alt="FB" class="w-4 h-4 rounded-full object-cover" /> Facebook
+                    </a>
+                    <a href="https://www.instagram.com/x_chuan_/" target="_blank" class="hover:text-white transition-colors flex items-center gap-2">
+                        <img src="instagram logo.jpg" alt="IG" class="w-4 h-4 rounded-full object-cover" /> Instagram
+                    </a>
+                    <a href="https://discordapp.com/users/aisaka8874" target="_blank" class="hover:text-white transition-colors flex items-center gap-2">
+                        <img src="discord logo.jpg" alt="Discord" class="w-4 h-4 rounded-full object-cover" /> Discord
+                    </a>
+                </div>
+                <div>
+                    <span>© 2026 Christian Q. Palacay</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JavaScript -->
+    <script>
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', function() {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Rotating Roles
+        const roles = ["Aspiring Developer", "IT Student", "Future Senior Developer", "Lifelong Learner"];
+        let roleIndex = 0;
+        const roleElement = document.getElementById('hero-role');
+        setInterval(() => {
+            roleIndex = (roleIndex + 1) % roles.length;
+            roleElement.style.opacity = '0';
+            setTimeout(() => {
+                roleElement.textContent = roles[roleIndex];
+                roleElement.style.opacity = '1';
+            }, 250);
+        }, 3000);
+    </script>
+</body>
+</html>
